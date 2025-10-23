@@ -1,10 +1,1 @@
-# Proyecto NOC
-
-El objetivo es crear una serie de tareas usando Arquitectura Limpia con TypeScript
-
-# dev
-
-PORT=3000
-
-MAILER_EMAIL=
-MAILER_SECRET_KEY=
+NOC Monitoring App (Node.js) A Node.js-based NOC application for system monitoring and log management. It integrates File System, MongoDB, and PostgreSQL for storing and organizing logs, and can send automated Gmail alerts for real-time notifications.
